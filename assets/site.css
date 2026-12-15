@@ -526,3 +526,9 @@ html[data-p=nfcore] .spot-grid { margin-top: 18px; }
   html[data-p=nfcore] .spot-cal li span { font-size: 13px; }
   html[data-p=nfcore] .spot-cal { padding: 16px; }
 }
+.price.p4{grid-template-columns:repeat(4,1fr)}
+.price.p4 .yr{color:var(--dim);margin:6px 0 16px;font-size:15px}
+.price.p4 .lim{list-style:none;margin:0;padding:16px 0 0;border-top:1px solid var(--ln);display:grid;gap:8px;font-size:15px}
+.pnote{text-align:center;max-width:760px;margin:22px auto 0;color:var(--dim);font-size:15px}
+@media(max-width:1060px){.price.p4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.price.p4{grid-template-columns:1fr}}
